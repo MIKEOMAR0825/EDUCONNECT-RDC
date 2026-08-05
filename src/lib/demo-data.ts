@@ -61,7 +61,7 @@ export const classes = [
 ];
 
 export const eleves = [
-  { matricule: "RDC-2026-00045879", nom: "Kabila Mwamba Grâce", classe: "4ème Scientifique", moyenne: 15.8, presence: 97, statut: "Actif" },
+  { matricule: "RDC-2026-00045879", nom: "Ngalula Mwamba Grâce", classe: "4ème Scientifique", moyenne: 15.8, presence: 97, statut: "Actif" },
   { matricule: "RDC-2026-00045880", nom: "Mukendi Tshibangu Jean", classe: "4ème Scientifique", moyenne: 12.4, presence: 88, statut: "Actif" },
   { matricule: "RDC-2026-00045881", nom: "Nsimba Lelo Espérance", classe: "3ème Commerciale", moyenne: 13.9, presence: 92, statut: "Actif" },
   { matricule: "RDC-2026-00045882", nom: "Ilunga Kasongo Patrick", classe: "6ème Scientifique", moyenne: 10.2, presence: 71, statut: "À risque" },
@@ -107,7 +107,7 @@ export const devoirs = [
 ];
 
 export const presenceJour = [
-  { nom: "Kabila Mwamba Grâce", presence: "Présent", comportement: "Excellent", participation: "Active", devoir: "Remis" },
+  { nom: "Ngalula Mwamba Grâce", presence: "Présent", comportement: "Excellent", participation: "Active", devoir: "Remis" },
   { nom: "Mukendi Tshibangu Jean", presence: "Retard", comportement: "Correct", participation: "Moyenne", devoir: "Remis" },
   { nom: "Nsimba Lelo Espérance", presence: "Présent", comportement: "Excellent", participation: "Active", devoir: "Non remis" },
   { nom: "Ilunga Kasongo Patrick", presence: "Absent", comportement: "—", participation: "—", devoir: "—" },
@@ -128,7 +128,7 @@ export const alertesIA = [
   },
   {
     titre: "Progression remarquable",
-    eleve: "Kabila Mwamba Grâce — 4ème Scientifique",
+    eleve: "Ngalula Mwamba Grâce — 4ème Scientifique",
     detail: "+2,2 points en deux périodes. Éligible au programme d'excellence provincial.",
     niveau: "positif" as const,
   },

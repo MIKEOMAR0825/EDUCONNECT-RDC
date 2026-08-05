@@ -46,11 +46,11 @@ function ParentPage() {
   return (
     <DashboardShell
       espace="Espace Parent"
-      entite="Parent de Grâce Kabila"
-      utilisateur="Mme Kabila"
+      entite="Parent de Grâce Ngalula"
+      utilisateur="Mme Ngalula"
       initiales="KA"
       items={items}
-      titre="Suivi de Grâce Kabila Mwamba"
+      titre="Suivi de Grâce Ngalula Mwamba"
       sousTitre="4ème Scientifique · Lycée Royal de Kinshasa · RDC-2026-00045879"
       actions={
         <>

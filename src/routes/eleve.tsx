@@ -35,7 +35,7 @@ function ElevePage() {
     <DashboardShell
       espace="Espace Élève"
       entite="4ème Scientifique"
-      utilisateur="Grâce Kabila"
+      utilisateur="Grâce Ngalula"
       initiales="GK"
       items={items}
       titre="Bonjour Grâce"
@@ -88,7 +88,7 @@ function ElevePage() {
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <p className="text-xs text-primary-foreground/70">République Démocratique du Congo</p>
-                    <p className="mt-1 font-display text-base font-semibold">Kabila Mwamba Grâce</p>
+                    <p className="mt-1 font-display text-base font-semibold">Ngalula Mwamba Grâce</p>
                     <p className="text-xs text-primary-foreground/80">4ème Scientifique</p>
                   </div>
                   <QrCode className="size-12 text-gold" />

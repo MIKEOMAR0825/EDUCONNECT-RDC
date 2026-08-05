@@ -215,7 +215,7 @@ function Accueil() {
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <p className="text-xs text-primary-foreground/70">République Démocratique du Congo</p>
-                    <p className="mt-1 font-display text-lg font-semibold">Kabila Mwamba Grâce</p>
+                    <p className="mt-1 font-display text-lg font-semibold">Ngalula Mwamba Grâce</p>
                     <p className="text-sm text-primary-foreground/80">4ème Scientifique · Lycée Royal de Kinshasa</p>
                   </div>
                   <QrCode className="size-14 text-gold" />
